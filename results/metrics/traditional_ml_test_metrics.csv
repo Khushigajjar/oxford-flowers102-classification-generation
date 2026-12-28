@@ -1,0 +1,2 @@
+selected_family,configuration,feature_set,accuracy,macro_precision,macro_recall,macro_f1,test_images
+Random forest,"{'n_estimators': 200, 'max_features': 0.5, 'min_samples_leaf': 2, 'random_state': 42}",hog_hsv,0.5841346153846154,0.5834728057482242,0.685058992303253,0.5954789786667015,832

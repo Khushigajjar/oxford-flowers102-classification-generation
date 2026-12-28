@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.ipynb_checkpoints/
+tmp/
+data/
+models/
+knowledge_base/vector_store/
+
+# Locally generated images and model-specific run artifacts
+results/generated_images/
+results/metrics/cvae_*
+results/figures/cvae_*
+
+# Previews contain images from the Oxford Flowers dataset
+results/figures/eda_train_*.png
+results/figures/eda_duplicate_review_12class.png
+
+# OS and test caches
+Thumbs.db
+.pytest_cache/

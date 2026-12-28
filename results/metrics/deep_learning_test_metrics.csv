@@ -1,0 +1,2 @@
+model,learning_rate,dropout,selected_epoch,accuracy,macro_precision,macro_recall,macro_f1,test_images
+EfficientNet-B0 transfer learning,0.001,0.5,18,0.9651442307692307,0.9648014081800228,0.9677757427134464,0.965871167787081,832

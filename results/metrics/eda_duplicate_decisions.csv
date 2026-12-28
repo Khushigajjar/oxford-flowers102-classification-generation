@@ -1,0 +1,5 @@
+image_ids,classes,splits,decision,kept_id,excluded_id,ssim_256
+"3285,3351","bird of paradise, bird of paradise","test, test",Near-identical copies of the same view. Keep 3285 and exclude 3351.,3285,3351,0.982
+"3293,3311","bird of paradise, bird of paradise","test, test",Different captures with distinct framing and leaf arrangement. Keep both.,both,,0.454
+"1757,1774","hibiscus, hibiscus","test, test",Near-identical copies of the same view with visible lighting and colour differences. Keep 1757 and exclude 1774.,1757,1774,0.835
+"2538,6539","morning glory (76, outside subset), common dandelion (50)","test, test",Different flower species. Keep selected image 6539 as common dandelion.,6539,2538 (outside subset),0.127

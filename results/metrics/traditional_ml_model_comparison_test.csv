@@ -1,0 +1,5 @@
+family,configuration,accuracy,macro_precision,macro_recall,macro_f1,test_images
+K-nearest neighbours,"{'n_neighbors': 1, 'weights': 'uniform', 'metric': 'euclidean'}",0.25841346153846156,0.40431040397888346,0.3303939358098438,0.26056764098815066,832
+Logistic regression,"{'C': 0.1, 'solver': 'lbfgs', 'max_iter': 5000}",0.5432692307692307,0.5276160874808054,0.584350956231768,0.5376668747773545,832
+Random forest,"{'n_estimators': 200, 'max_features': 0.5, 'min_samples_leaf': 2, 'random_state': 42}",0.5841346153846154,0.5834728057482242,0.685058992303253,0.5954789786667015,832
+SVM,"{'kernel': 'linear', 'C': 0.1}",0.515625,0.5336388231727842,0.5563762252571498,0.5155474931852052,832

@@ -1,0 +1,103 @@
+class_id,train,validation,test,total,flower
+1,10,10,20,40,pink primrose
+2,10,10,40,60,hard-leaved pocket orchid
+3,10,10,20,40,canterbury bells
+4,10,10,36,56,sweet pea
+5,10,10,45,65,english marigold
+6,10,10,25,45,tiger lily
+7,10,10,20,40,moon orchid
+8,10,10,65,85,bird of paradise
+9,10,10,26,46,monkshood
+10,10,10,25,45,globe thistle
+11,10,10,67,87,snapdragon
+12,10,10,67,87,colt's foot
+13,10,10,29,49,king protea
+14,10,10,28,48,spear thistle
+15,10,10,29,49,yellow iris
+16,10,10,21,41,globe-flower
+17,10,10,65,85,purple coneflower
+18,10,10,62,82,peruvian lily
+19,10,10,29,49,balloon flower
+20,10,10,36,56,giant white arum lily
+21,10,10,20,40,fire lily
+22,10,10,39,59,pincushion flower
+23,10,10,71,91,fritillary
+24,10,10,22,42,red ginger
+25,10,10,21,41,grape hyacinth
+26,10,10,21,41,corn poppy
+27,10,10,20,40,prince of wales feathers
+28,10,10,46,66,stemless gentian
+29,10,10,58,78,artichoke
+30,10,10,65,85,sweet william
+31,10,10,32,52,carnation
+32,10,10,25,45,garden phlox
+33,10,10,26,46,love in the mist
+34,10,10,20,40,mexican aster
+35,10,10,23,43,alpine sea holly
+36,10,10,55,75,ruby-lipped cattleya
+37,10,10,88,108,cape flower
+38,10,10,36,56,great masterwort
+39,10,10,21,41,siam tulip
+40,10,10,47,67,lenten rose
+41,10,10,107,127,barbeton daisy
+42,10,10,39,59,daffodil
+43,10,10,110,130,sword lily
+44,10,10,73,93,poinsettia
+45,10,10,20,40,bolero deep blue
+46,10,10,176,196,wallflower
+47,10,10,47,67,marigold
+48,10,10,51,71,buttercup
+49,10,10,29,49,oxeye daisy
+50,10,10,72,92,common dandelion
+51,10,10,238,258,petunia
+52,10,10,65,85,wild pansy
+53,10,10,73,93,primula
+54,10,10,41,61,sunflower
+55,10,10,51,71,pelargonium
+56,10,10,89,109,bishop of llandaff
+57,10,10,47,67,gaura
+58,10,10,94,114,geranium
+59,10,10,47,67,orange dahlia
+60,10,10,89,109,pink-yellow dahlia?
+61,10,10,30,50,cautleya spicata
+62,10,10,35,55,japanese anemone
+63,10,10,34,54,black-eyed susan
+64,10,10,32,52,silverbush
+65,10,10,82,102,californian poppy
+66,10,10,41,61,osteospermum
+67,10,10,22,42,spring crocus
+68,10,10,34,54,bearded iris
+69,10,10,34,54,windflower
+70,10,10,42,62,tree poppy
+71,10,10,58,78,gazania
+72,10,10,76,96,azalea
+73,10,10,174,194,water lily
+74,10,10,151,171,rose
+75,10,10,100,120,thorn apple
+76,10,10,87,107,morning glory
+77,10,10,231,251,passion flower
+78,10,10,117,137,lotus
+79,10,10,21,41,toad lily
+80,10,10,85,105,anthurium
+81,10,10,146,166,frangipani
+82,10,10,92,112,clematis
+83,10,10,111,131,hibiscus
+84,10,10,66,86,columbine
+85,10,10,43,63,desert-rose
+86,10,10,38,58,tree mallow
+87,10,10,43,63,magnolia
+88,10,10,134,154,cyclamen
+89,10,10,164,184,watercress
+90,10,10,62,82,canna lily
+91,10,10,56,76,hippeastrum
+92,10,10,46,66,bee balm
+93,10,10,26,46,ball moss
+94,10,10,142,162,foxglove
+95,10,10,108,128,bougainvillea
+96,10,10,71,91,camellia
+97,10,10,46,66,mallow
+98,10,10,62,82,mexican petunia
+99,10,10,43,63,bromelia
+100,10,10,29,49,blanket flower
+101,10,10,38,58,trumpet creeper
+102,10,10,28,48,blackberry lily

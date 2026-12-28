@@ -1,0 +1,1073 @@
+image_id,file,split,class_id,flower,target
+252,image_00252.jpg,test,73,water lily,9
+253,image_00253.jpg,test,73,water lily,9
+254,image_00254.jpg,test,73,water lily,9
+255,image_00255.jpg,validation,73,water lily,9
+256,image_00256.jpg,test,73,water lily,9
+257,image_00257.jpg,test,73,water lily,9
+258,image_00258.jpg,test,73,water lily,9
+259,image_00259.jpg,test,73,water lily,9
+260,image_00260.jpg,test,73,water lily,9
+261,image_00261.jpg,test,73,water lily,9
+262,image_00262.jpg,test,73,water lily,9
+263,image_00263.jpg,test,73,water lily,9
+264,image_00264.jpg,test,73,water lily,9
+265,image_00265.jpg,test,73,water lily,9
+266,image_00266.jpg,test,73,water lily,9
+267,image_00267.jpg,test,73,water lily,9
+268,image_00268.jpg,test,73,water lily,9
+269,image_00269.jpg,validation,73,water lily,9
+270,image_00270.jpg,test,73,water lily,9
+271,image_00271.jpg,test,73,water lily,9
+272,image_00272.jpg,test,73,water lily,9
+273,image_00273.jpg,test,73,water lily,9
+274,image_00274.jpg,train,73,water lily,9
+275,image_00275.jpg,test,73,water lily,9
+276,image_00276.jpg,test,73,water lily,9
+277,image_00277.jpg,test,73,water lily,9
+278,image_00278.jpg,test,73,water lily,9
+279,image_00279.jpg,test,73,water lily,9
+280,image_00280.jpg,test,73,water lily,9
+281,image_00281.jpg,test,73,water lily,9
+282,image_00282.jpg,test,73,water lily,9
+283,image_00283.jpg,test,73,water lily,9
+284,image_00284.jpg,test,73,water lily,9
+285,image_00285.jpg,validation,73,water lily,9
+286,image_00286.jpg,test,73,water lily,9
+287,image_00287.jpg,test,73,water lily,9
+288,image_00288.jpg,test,73,water lily,9
+289,image_00289.jpg,test,73,water lily,9
+290,image_00290.jpg,test,73,water lily,9
+291,image_00291.jpg,validation,73,water lily,9
+292,image_00292.jpg,test,73,water lily,9
+293,image_00293.jpg,test,73,water lily,9
+294,image_00294.jpg,test,73,water lily,9
+295,image_00295.jpg,test,73,water lily,9
+296,image_00296.jpg,test,73,water lily,9
+297,image_00297.jpg,train,73,water lily,9
+298,image_00298.jpg,test,73,water lily,9
+299,image_00299.jpg,test,73,water lily,9
+300,image_00300.jpg,test,73,water lily,9
+301,image_00301.jpg,test,73,water lily,9
+302,image_00302.jpg,test,73,water lily,9
+303,image_00303.jpg,test,73,water lily,9
+304,image_00304.jpg,validation,73,water lily,9
+305,image_00305.jpg,test,73,water lily,9
+306,image_00306.jpg,test,73,water lily,9
+307,image_00307.jpg,test,73,water lily,9
+308,image_00308.jpg,test,73,water lily,9
+309,image_00309.jpg,test,73,water lily,9
+310,image_00310.jpg,test,73,water lily,9
+311,image_00311.jpg,test,73,water lily,9
+312,image_00312.jpg,test,73,water lily,9
+313,image_00313.jpg,test,73,water lily,9
+314,image_00314.jpg,test,73,water lily,9
+315,image_00315.jpg,test,73,water lily,9
+316,image_00316.jpg,test,73,water lily,9
+317,image_00317.jpg,test,73,water lily,9
+318,image_00318.jpg,test,73,water lily,9
+319,image_00319.jpg,train,73,water lily,9
+320,image_00320.jpg,test,73,water lily,9
+321,image_00321.jpg,test,73,water lily,9
+322,image_00322.jpg,test,73,water lily,9
+323,image_00323.jpg,test,73,water lily,9
+324,image_00324.jpg,test,73,water lily,9
+325,image_00325.jpg,test,73,water lily,9
+326,image_00326.jpg,test,73,water lily,9
+327,image_00327.jpg,test,73,water lily,9
+328,image_00328.jpg,test,73,water lily,9
+329,image_00329.jpg,test,73,water lily,9
+330,image_00330.jpg,test,73,water lily,9
+331,image_00331.jpg,test,73,water lily,9
+332,image_00332.jpg,test,73,water lily,9
+333,image_00333.jpg,test,73,water lily,9
+334,image_00334.jpg,test,73,water lily,9
+335,image_00335.jpg,test,73,water lily,9
+336,image_00336.jpg,test,73,water lily,9
+337,image_00337.jpg,test,73,water lily,9
+338,image_00338.jpg,test,73,water lily,9
+339,image_00339.jpg,test,73,water lily,9
+340,image_00340.jpg,test,73,water lily,9
+341,image_00341.jpg,test,73,water lily,9
+342,image_00342.jpg,test,73,water lily,9
+343,image_00343.jpg,test,73,water lily,9
+344,image_00344.jpg,test,73,water lily,9
+345,image_00345.jpg,test,73,water lily,9
+346,image_00346.jpg,test,73,water lily,9
+347,image_00347.jpg,test,73,water lily,9
+348,image_00348.jpg,test,73,water lily,9
+349,image_00349.jpg,test,73,water lily,9
+350,image_00350.jpg,test,73,water lily,9
+351,image_00351.jpg,test,73,water lily,9
+352,image_00352.jpg,test,73,water lily,9
+353,image_00353.jpg,test,73,water lily,9
+354,image_00354.jpg,test,73,water lily,9
+355,image_00355.jpg,test,73,water lily,9
+356,image_00356.jpg,test,73,water lily,9
+357,image_00357.jpg,test,73,water lily,9
+358,image_00358.jpg,test,73,water lily,9
+359,image_00359.jpg,test,73,water lily,9
+360,image_00360.jpg,test,73,water lily,9
+361,image_00361.jpg,test,73,water lily,9
+362,image_00362.jpg,test,73,water lily,9
+363,image_00363.jpg,test,73,water lily,9
+364,image_00364.jpg,validation,73,water lily,9
+365,image_00365.jpg,test,73,water lily,9
+366,image_00366.jpg,validation,73,water lily,9
+367,image_00367.jpg,test,73,water lily,9
+368,image_00368.jpg,test,73,water lily,9
+369,image_00369.jpg,test,73,water lily,9
+370,image_00370.jpg,test,73,water lily,9
+371,image_00371.jpg,test,73,water lily,9
+372,image_00372.jpg,test,73,water lily,9
+373,image_00373.jpg,test,73,water lily,9
+374,image_00374.jpg,test,73,water lily,9
+375,image_00375.jpg,train,73,water lily,9
+376,image_00376.jpg,test,73,water lily,9
+377,image_00377.jpg,test,73,water lily,9
+378,image_00378.jpg,test,73,water lily,9
+379,image_00379.jpg,test,73,water lily,9
+380,image_00380.jpg,train,73,water lily,9
+381,image_00381.jpg,validation,73,water lily,9
+382,image_00382.jpg,test,73,water lily,9
+383,image_00383.jpg,train,73,water lily,9
+384,image_00384.jpg,test,73,water lily,9
+385,image_00385.jpg,test,73,water lily,9
+386,image_00386.jpg,test,73,water lily,9
+387,image_00387.jpg,test,73,water lily,9
+388,image_00388.jpg,test,73,water lily,9
+389,image_00389.jpg,test,73,water lily,9
+390,image_00390.jpg,test,73,water lily,9
+391,image_00391.jpg,test,73,water lily,9
+392,image_00392.jpg,test,73,water lily,9
+393,image_00393.jpg,test,73,water lily,9
+394,image_00394.jpg,test,73,water lily,9
+395,image_00395.jpg,test,73,water lily,9
+396,image_00396.jpg,test,73,water lily,9
+397,image_00397.jpg,test,73,water lily,9
+398,image_00398.jpg,test,73,water lily,9
+399,image_00399.jpg,test,73,water lily,9
+400,image_00400.jpg,validation,73,water lily,9
+401,image_00401.jpg,train,73,water lily,9
+402,image_00402.jpg,test,73,water lily,9
+403,image_00403.jpg,test,73,water lily,9
+404,image_00404.jpg,test,73,water lily,9
+405,image_00405.jpg,test,73,water lily,9
+406,image_00406.jpg,test,73,water lily,9
+407,image_00407.jpg,test,73,water lily,9
+408,image_00408.jpg,test,73,water lily,9
+409,image_00409.jpg,test,73,water lily,9
+410,image_00410.jpg,test,73,water lily,9
+411,image_00411.jpg,train,73,water lily,9
+412,image_00412.jpg,test,73,water lily,9
+413,image_00413.jpg,test,73,water lily,9
+414,image_00414.jpg,test,73,water lily,9
+415,image_00415.jpg,test,73,water lily,9
+416,image_00416.jpg,test,73,water lily,9
+417,image_00417.jpg,test,73,water lily,9
+418,image_00418.jpg,test,73,water lily,9
+419,image_00419.jpg,test,73,water lily,9
+420,image_00420.jpg,test,73,water lily,9
+421,image_00421.jpg,test,73,water lily,9
+422,image_00422.jpg,test,73,water lily,9
+423,image_00423.jpg,test,73,water lily,9
+424,image_00424.jpg,test,73,water lily,9
+425,image_00425.jpg,test,73,water lily,9
+426,image_00426.jpg,test,73,water lily,9
+427,image_00427.jpg,test,73,water lily,9
+428,image_00428.jpg,test,73,water lily,9
+429,image_00429.jpg,test,73,water lily,9
+430,image_00430.jpg,test,73,water lily,9
+431,image_00431.jpg,test,73,water lily,9
+432,image_00432.jpg,test,73,water lily,9
+433,image_00433.jpg,validation,73,water lily,9
+434,image_00434.jpg,test,73,water lily,9
+435,image_00435.jpg,test,73,water lily,9
+436,image_00436.jpg,test,73,water lily,9
+437,image_00437.jpg,test,73,water lily,9
+438,image_00438.jpg,test,73,water lily,9
+439,image_00439.jpg,test,73,water lily,9
+440,image_00440.jpg,test,73,water lily,9
+441,image_00441.jpg,test,73,water lily,9
+442,image_00442.jpg,train,73,water lily,9
+443,image_00443.jpg,test,73,water lily,9
+444,image_00444.jpg,train,73,water lily,9
+445,image_00445.jpg,test,73,water lily,9
+1143,image_01143.jpg,test,74,rose,10
+1144,image_01144.jpg,test,74,rose,10
+1145,image_01145.jpg,test,74,rose,10
+1146,image_01146.jpg,test,74,rose,10
+1147,image_01147.jpg,validation,74,rose,10
+1148,image_01148.jpg,test,74,rose,10
+1149,image_01149.jpg,test,74,rose,10
+1150,image_01150.jpg,test,74,rose,10
+1151,image_01151.jpg,test,74,rose,10
+1152,image_01152.jpg,validation,74,rose,10
+1153,image_01153.jpg,test,74,rose,10
+1154,image_01154.jpg,test,74,rose,10
+1155,image_01155.jpg,test,74,rose,10
+1156,image_01156.jpg,test,74,rose,10
+1157,image_01157.jpg,test,74,rose,10
+1158,image_01158.jpg,test,74,rose,10
+1159,image_01159.jpg,validation,74,rose,10
+1160,image_01160.jpg,test,74,rose,10
+1161,image_01161.jpg,test,74,rose,10
+1162,image_01162.jpg,validation,74,rose,10
+1163,image_01163.jpg,test,74,rose,10
+1164,image_01164.jpg,test,74,rose,10
+1165,image_01165.jpg,test,74,rose,10
+1166,image_01166.jpg,test,74,rose,10
+1167,image_01167.jpg,test,74,rose,10
+1168,image_01168.jpg,test,74,rose,10
+1169,image_01169.jpg,test,74,rose,10
+1170,image_01170.jpg,test,74,rose,10
+1171,image_01171.jpg,test,74,rose,10
+1172,image_01172.jpg,test,74,rose,10
+1173,image_01173.jpg,test,74,rose,10
+1174,image_01174.jpg,test,74,rose,10
+1175,image_01175.jpg,test,74,rose,10
+1176,image_01176.jpg,train,74,rose,10
+1177,image_01177.jpg,test,74,rose,10
+1178,image_01178.jpg,test,74,rose,10
+1179,image_01179.jpg,test,74,rose,10
+1180,image_01180.jpg,test,74,rose,10
+1181,image_01181.jpg,test,74,rose,10
+1182,image_01182.jpg,test,74,rose,10
+1183,image_01183.jpg,test,74,rose,10
+1184,image_01184.jpg,test,74,rose,10
+1185,image_01185.jpg,test,74,rose,10
+1186,image_01186.jpg,test,74,rose,10
+1187,image_01187.jpg,test,74,rose,10
+1188,image_01188.jpg,test,74,rose,10
+1189,image_01189.jpg,test,74,rose,10
+1190,image_01190.jpg,validation,74,rose,10
+1191,image_01191.jpg,test,74,rose,10
+1192,image_01192.jpg,test,74,rose,10
+1193,image_01193.jpg,test,74,rose,10
+1194,image_01194.jpg,test,74,rose,10
+1195,image_01195.jpg,test,74,rose,10
+1196,image_01196.jpg,validation,74,rose,10
+1197,image_01197.jpg,test,74,rose,10
+1198,image_01198.jpg,test,74,rose,10
+1199,image_01199.jpg,test,74,rose,10
+1200,image_01200.jpg,test,74,rose,10
+1201,image_01201.jpg,test,74,rose,10
+1202,image_01202.jpg,test,74,rose,10
+1203,image_01203.jpg,test,74,rose,10
+1204,image_01204.jpg,test,74,rose,10
+1205,image_01205.jpg,test,74,rose,10
+1206,image_01206.jpg,test,74,rose,10
+1207,image_01207.jpg,test,74,rose,10
+1208,image_01208.jpg,test,74,rose,10
+1209,image_01209.jpg,test,74,rose,10
+1210,image_01210.jpg,test,74,rose,10
+1211,image_01211.jpg,test,74,rose,10
+1212,image_01212.jpg,validation,74,rose,10
+1213,image_01213.jpg,train,74,rose,10
+1214,image_01214.jpg,test,74,rose,10
+1215,image_01215.jpg,test,74,rose,10
+1216,image_01216.jpg,test,74,rose,10
+1217,image_01217.jpg,test,74,rose,10
+1218,image_01218.jpg,test,74,rose,10
+1219,image_01219.jpg,test,74,rose,10
+1220,image_01220.jpg,test,74,rose,10
+1221,image_01221.jpg,train,74,rose,10
+1222,image_01222.jpg,test,74,rose,10
+1223,image_01223.jpg,test,74,rose,10
+1224,image_01224.jpg,test,74,rose,10
+1225,image_01225.jpg,test,74,rose,10
+1226,image_01226.jpg,test,74,rose,10
+1227,image_01227.jpg,test,74,rose,10
+1228,image_01228.jpg,test,74,rose,10
+1229,image_01229.jpg,test,74,rose,10
+1230,image_01230.jpg,test,74,rose,10
+1231,image_01231.jpg,test,74,rose,10
+1232,image_01232.jpg,test,74,rose,10
+1233,image_01233.jpg,test,74,rose,10
+1234,image_01234.jpg,train,74,rose,10
+1235,image_01235.jpg,test,74,rose,10
+1236,image_01236.jpg,train,74,rose,10
+1237,image_01237.jpg,test,74,rose,10
+1238,image_01238.jpg,test,74,rose,10
+1239,image_01239.jpg,test,74,rose,10
+1240,image_01240.jpg,test,74,rose,10
+1241,image_01241.jpg,test,74,rose,10
+1242,image_01242.jpg,test,74,rose,10
+1243,image_01243.jpg,test,74,rose,10
+1244,image_01244.jpg,test,74,rose,10
+1245,image_01245.jpg,test,74,rose,10
+1246,image_01246.jpg,test,74,rose,10
+1247,image_01247.jpg,test,74,rose,10
+1248,image_01248.jpg,test,74,rose,10
+1249,image_01249.jpg,test,74,rose,10
+1250,image_01250.jpg,test,74,rose,10
+1251,image_01251.jpg,validation,74,rose,10
+1252,image_01252.jpg,test,74,rose,10
+1253,image_01253.jpg,test,74,rose,10
+1254,image_01254.jpg,train,74,rose,10
+1255,image_01255.jpg,test,74,rose,10
+1256,image_01256.jpg,test,74,rose,10
+1257,image_01257.jpg,test,74,rose,10
+1258,image_01258.jpg,test,74,rose,10
+1259,image_01259.jpg,test,74,rose,10
+1260,image_01260.jpg,test,74,rose,10
+1261,image_01261.jpg,validation,74,rose,10
+1262,image_01262.jpg,test,74,rose,10
+1263,image_01263.jpg,test,74,rose,10
+1264,image_01264.jpg,test,74,rose,10
+1265,image_01265.jpg,test,74,rose,10
+1266,image_01266.jpg,test,74,rose,10
+1267,image_01267.jpg,test,74,rose,10
+1268,image_01268.jpg,test,74,rose,10
+1269,image_01269.jpg,test,74,rose,10
+1270,image_01270.jpg,train,74,rose,10
+1271,image_01271.jpg,validation,74,rose,10
+1272,image_01272.jpg,test,74,rose,10
+1273,image_01273.jpg,test,74,rose,10
+1274,image_01274.jpg,test,74,rose,10
+1275,image_01275.jpg,test,74,rose,10
+1276,image_01276.jpg,test,74,rose,10
+1277,image_01277.jpg,test,74,rose,10
+1278,image_01278.jpg,test,74,rose,10
+1279,image_01279.jpg,test,74,rose,10
+1280,image_01280.jpg,test,74,rose,10
+1281,image_01281.jpg,test,74,rose,10
+1282,image_01282.jpg,test,74,rose,10
+1283,image_01283.jpg,test,74,rose,10
+1284,image_01284.jpg,test,74,rose,10
+1285,image_01285.jpg,train,74,rose,10
+1286,image_01286.jpg,test,74,rose,10
+1287,image_01287.jpg,test,74,rose,10
+1288,image_01288.jpg,test,74,rose,10
+1289,image_01289.jpg,test,74,rose,10
+1290,image_01290.jpg,test,74,rose,10
+1291,image_01291.jpg,test,74,rose,10
+1292,image_01292.jpg,test,74,rose,10
+1293,image_01293.jpg,test,74,rose,10
+1294,image_01294.jpg,test,74,rose,10
+1295,image_01295.jpg,train,74,rose,10
+1296,image_01296.jpg,test,74,rose,10
+1297,image_01297.jpg,test,74,rose,10
+1298,image_01298.jpg,test,74,rose,10
+1299,image_01299.jpg,test,74,rose,10
+1300,image_01300.jpg,test,74,rose,10
+1301,image_01301.jpg,test,74,rose,10
+1302,image_01302.jpg,test,74,rose,10
+1303,image_01303.jpg,test,74,rose,10
+1304,image_01304.jpg,train,74,rose,10
+1305,image_01305.jpg,test,74,rose,10
+1306,image_01306.jpg,test,74,rose,10
+1307,image_01307.jpg,test,74,rose,10
+1308,image_01308.jpg,test,74,rose,10
+1309,image_01309.jpg,test,74,rose,10
+1310,image_01310.jpg,test,74,rose,10
+1311,image_01311.jpg,test,74,rose,10
+1312,image_01312.jpg,test,74,rose,10
+1313,image_01313.jpg,test,74,rose,10
+1696,image_01696.jpg,test,83,hibiscus,11
+1697,image_01697.jpg,test,83,hibiscus,11
+1698,image_01698.jpg,test,83,hibiscus,11
+1699,image_01699.jpg,test,83,hibiscus,11
+1700,image_01700.jpg,test,83,hibiscus,11
+1701,image_01701.jpg,test,83,hibiscus,11
+1702,image_01702.jpg,test,83,hibiscus,11
+1703,image_01703.jpg,test,83,hibiscus,11
+1704,image_01704.jpg,test,83,hibiscus,11
+1705,image_01705.jpg,train,83,hibiscus,11
+1706,image_01706.jpg,test,83,hibiscus,11
+1707,image_01707.jpg,test,83,hibiscus,11
+1708,image_01708.jpg,test,83,hibiscus,11
+1709,image_01709.jpg,test,83,hibiscus,11
+1710,image_01710.jpg,test,83,hibiscus,11
+1711,image_01711.jpg,test,83,hibiscus,11
+1712,image_01712.jpg,test,83,hibiscus,11
+1713,image_01713.jpg,test,83,hibiscus,11
+1714,image_01714.jpg,test,83,hibiscus,11
+1715,image_01715.jpg,train,83,hibiscus,11
+1716,image_01716.jpg,train,83,hibiscus,11
+1717,image_01717.jpg,test,83,hibiscus,11
+1718,image_01718.jpg,test,83,hibiscus,11
+1719,image_01719.jpg,validation,83,hibiscus,11
+1720,image_01720.jpg,test,83,hibiscus,11
+1721,image_01721.jpg,test,83,hibiscus,11
+1722,image_01722.jpg,test,83,hibiscus,11
+1723,image_01723.jpg,test,83,hibiscus,11
+1724,image_01724.jpg,test,83,hibiscus,11
+1725,image_01725.jpg,test,83,hibiscus,11
+1726,image_01726.jpg,test,83,hibiscus,11
+1727,image_01727.jpg,test,83,hibiscus,11
+1728,image_01728.jpg,test,83,hibiscus,11
+1729,image_01729.jpg,test,83,hibiscus,11
+1730,image_01730.jpg,test,83,hibiscus,11
+1731,image_01731.jpg,test,83,hibiscus,11
+1732,image_01732.jpg,test,83,hibiscus,11
+1733,image_01733.jpg,test,83,hibiscus,11
+1734,image_01734.jpg,test,83,hibiscus,11
+1735,image_01735.jpg,test,83,hibiscus,11
+1736,image_01736.jpg,test,83,hibiscus,11
+1737,image_01737.jpg,test,83,hibiscus,11
+1738,image_01738.jpg,test,83,hibiscus,11
+1739,image_01739.jpg,test,83,hibiscus,11
+1740,image_01740.jpg,test,83,hibiscus,11
+1741,image_01741.jpg,test,83,hibiscus,11
+1742,image_01742.jpg,validation,83,hibiscus,11
+1743,image_01743.jpg,test,83,hibiscus,11
+1744,image_01744.jpg,test,83,hibiscus,11
+1745,image_01745.jpg,test,83,hibiscus,11
+1746,image_01746.jpg,test,83,hibiscus,11
+1747,image_01747.jpg,validation,83,hibiscus,11
+1748,image_01748.jpg,test,83,hibiscus,11
+1749,image_01749.jpg,test,83,hibiscus,11
+1750,image_01750.jpg,test,83,hibiscus,11
+1751,image_01751.jpg,validation,83,hibiscus,11
+1752,image_01752.jpg,test,83,hibiscus,11
+1753,image_01753.jpg,test,83,hibiscus,11
+1754,image_01754.jpg,test,83,hibiscus,11
+1755,image_01755.jpg,test,83,hibiscus,11
+1756,image_01756.jpg,test,83,hibiscus,11
+1757,image_01757.jpg,test,83,hibiscus,11
+1758,image_01758.jpg,test,83,hibiscus,11
+1759,image_01759.jpg,train,83,hibiscus,11
+1760,image_01760.jpg,train,83,hibiscus,11
+1761,image_01761.jpg,test,83,hibiscus,11
+1762,image_01762.jpg,test,83,hibiscus,11
+1763,image_01763.jpg,validation,83,hibiscus,11
+1764,image_01764.jpg,test,83,hibiscus,11
+1765,image_01765.jpg,test,83,hibiscus,11
+1766,image_01766.jpg,test,83,hibiscus,11
+1767,image_01767.jpg,test,83,hibiscus,11
+1768,image_01768.jpg,test,83,hibiscus,11
+1769,image_01769.jpg,test,83,hibiscus,11
+1770,image_01770.jpg,test,83,hibiscus,11
+1771,image_01771.jpg,test,83,hibiscus,11
+1772,image_01772.jpg,test,83,hibiscus,11
+1773,image_01773.jpg,test,83,hibiscus,11
+1775,image_01775.jpg,test,83,hibiscus,11
+1776,image_01776.jpg,validation,83,hibiscus,11
+1777,image_01777.jpg,test,83,hibiscus,11
+1778,image_01778.jpg,test,83,hibiscus,11
+1779,image_01779.jpg,train,83,hibiscus,11
+1780,image_01780.jpg,test,83,hibiscus,11
+1781,image_01781.jpg,validation,83,hibiscus,11
+1782,image_01782.jpg,test,83,hibiscus,11
+1783,image_01783.jpg,test,83,hibiscus,11
+1784,image_01784.jpg,test,83,hibiscus,11
+1785,image_01785.jpg,train,83,hibiscus,11
+1786,image_01786.jpg,test,83,hibiscus,11
+1787,image_01787.jpg,test,83,hibiscus,11
+1788,image_01788.jpg,test,83,hibiscus,11
+1789,image_01789.jpg,validation,83,hibiscus,11
+1790,image_01790.jpg,test,83,hibiscus,11
+1791,image_01791.jpg,test,83,hibiscus,11
+1792,image_01792.jpg,test,83,hibiscus,11
+1793,image_01793.jpg,test,83,hibiscus,11
+1794,image_01794.jpg,test,83,hibiscus,11
+1795,image_01795.jpg,test,83,hibiscus,11
+1796,image_01796.jpg,validation,83,hibiscus,11
+1797,image_01797.jpg,validation,83,hibiscus,11
+1798,image_01798.jpg,test,83,hibiscus,11
+1799,image_01799.jpg,test,83,hibiscus,11
+1800,image_01800.jpg,test,83,hibiscus,11
+1801,image_01801.jpg,test,83,hibiscus,11
+1802,image_01802.jpg,test,83,hibiscus,11
+1803,image_01803.jpg,test,83,hibiscus,11
+1804,image_01804.jpg,test,83,hibiscus,11
+1805,image_01805.jpg,test,83,hibiscus,11
+1806,image_01806.jpg,test,83,hibiscus,11
+1807,image_01807.jpg,test,83,hibiscus,11
+1808,image_01808.jpg,test,83,hibiscus,11
+1809,image_01809.jpg,test,83,hibiscus,11
+1810,image_01810.jpg,test,83,hibiscus,11
+1811,image_01811.jpg,test,83,hibiscus,11
+1812,image_01812.jpg,test,83,hibiscus,11
+1813,image_01813.jpg,test,83,hibiscus,11
+1814,image_01814.jpg,test,83,hibiscus,11
+1815,image_01815.jpg,test,83,hibiscus,11
+1816,image_01816.jpg,train,83,hibiscus,11
+1817,image_01817.jpg,test,83,hibiscus,11
+1818,image_01818.jpg,test,83,hibiscus,11
+1819,image_01819.jpg,train,83,hibiscus,11
+1820,image_01820.jpg,test,83,hibiscus,11
+1821,image_01821.jpg,train,83,hibiscus,11
+1822,image_01822.jpg,test,83,hibiscus,11
+1823,image_01823.jpg,test,83,hibiscus,11
+1824,image_01824.jpg,test,83,hibiscus,11
+1825,image_01825.jpg,test,83,hibiscus,11
+1826,image_01826.jpg,test,83,hibiscus,11
+3284,image_03284.jpg,test,8,bird of paradise,3
+3285,image_03285.jpg,test,8,bird of paradise,3
+3286,image_03286.jpg,test,8,bird of paradise,3
+3287,image_03287.jpg,test,8,bird of paradise,3
+3288,image_03288.jpg,test,8,bird of paradise,3
+3289,image_03289.jpg,test,8,bird of paradise,3
+3290,image_03290.jpg,test,8,bird of paradise,3
+3291,image_03291.jpg,test,8,bird of paradise,3
+3292,image_03292.jpg,test,8,bird of paradise,3
+3293,image_03293.jpg,test,8,bird of paradise,3
+3294,image_03294.jpg,train,8,bird of paradise,3
+3295,image_03295.jpg,validation,8,bird of paradise,3
+3296,image_03296.jpg,test,8,bird of paradise,3
+3297,image_03297.jpg,validation,8,bird of paradise,3
+3298,image_03298.jpg,validation,8,bird of paradise,3
+3299,image_03299.jpg,test,8,bird of paradise,3
+3300,image_03300.jpg,test,8,bird of paradise,3
+3301,image_03301.jpg,test,8,bird of paradise,3
+3302,image_03302.jpg,train,8,bird of paradise,3
+3303,image_03303.jpg,test,8,bird of paradise,3
+3304,image_03304.jpg,test,8,bird of paradise,3
+3305,image_03305.jpg,test,8,bird of paradise,3
+3306,image_03306.jpg,validation,8,bird of paradise,3
+3307,image_03307.jpg,test,8,bird of paradise,3
+3308,image_03308.jpg,test,8,bird of paradise,3
+3309,image_03309.jpg,test,8,bird of paradise,3
+3310,image_03310.jpg,validation,8,bird of paradise,3
+3311,image_03311.jpg,test,8,bird of paradise,3
+3312,image_03312.jpg,test,8,bird of paradise,3
+3313,image_03313.jpg,train,8,bird of paradise,3
+3314,image_03314.jpg,test,8,bird of paradise,3
+3315,image_03315.jpg,train,8,bird of paradise,3
+3316,image_03316.jpg,test,8,bird of paradise,3
+3317,image_03317.jpg,test,8,bird of paradise,3
+3318,image_03318.jpg,validation,8,bird of paradise,3
+3319,image_03319.jpg,test,8,bird of paradise,3
+3320,image_03320.jpg,test,8,bird of paradise,3
+3321,image_03321.jpg,test,8,bird of paradise,3
+3322,image_03322.jpg,test,8,bird of paradise,3
+3323,image_03323.jpg,test,8,bird of paradise,3
+3324,image_03324.jpg,test,8,bird of paradise,3
+3325,image_03325.jpg,test,8,bird of paradise,3
+3326,image_03326.jpg,test,8,bird of paradise,3
+3327,image_03327.jpg,validation,8,bird of paradise,3
+3328,image_03328.jpg,test,8,bird of paradise,3
+3329,image_03329.jpg,test,8,bird of paradise,3
+3330,image_03330.jpg,test,8,bird of paradise,3
+3331,image_03331.jpg,test,8,bird of paradise,3
+3332,image_03332.jpg,test,8,bird of paradise,3
+3333,image_03333.jpg,train,8,bird of paradise,3
+3334,image_03334.jpg,test,8,bird of paradise,3
+3335,image_03335.jpg,test,8,bird of paradise,3
+3336,image_03336.jpg,train,8,bird of paradise,3
+3337,image_03337.jpg,validation,8,bird of paradise,3
+3338,image_03338.jpg,test,8,bird of paradise,3
+3339,image_03339.jpg,validation,8,bird of paradise,3
+3340,image_03340.jpg,test,8,bird of paradise,3
+3341,image_03341.jpg,test,8,bird of paradise,3
+3342,image_03342.jpg,test,8,bird of paradise,3
+3343,image_03343.jpg,test,8,bird of paradise,3
+3344,image_03344.jpg,test,8,bird of paradise,3
+3345,image_03345.jpg,train,8,bird of paradise,3
+3346,image_03346.jpg,validation,8,bird of paradise,3
+3347,image_03347.jpg,test,8,bird of paradise,3
+3348,image_03348.jpg,test,8,bird of paradise,3
+3349,image_03349.jpg,test,8,bird of paradise,3
+3350,image_03350.jpg,test,8,bird of paradise,3
+3352,image_03352.jpg,test,8,bird of paradise,3
+3353,image_03353.jpg,test,8,bird of paradise,3
+3354,image_03354.jpg,test,8,bird of paradise,3
+3355,image_03355.jpg,test,8,bird of paradise,3
+3356,image_03356.jpg,train,8,bird of paradise,3
+3357,image_03357.jpg,test,8,bird of paradise,3
+3358,image_03358.jpg,test,8,bird of paradise,3
+3359,image_03359.jpg,test,8,bird of paradise,3
+3360,image_03360.jpg,train,8,bird of paradise,3
+3361,image_03361.jpg,test,8,bird of paradise,3
+3362,image_03362.jpg,train,8,bird of paradise,3
+3363,image_03363.jpg,test,8,bird of paradise,3
+3364,image_03364.jpg,test,8,bird of paradise,3
+3365,image_03365.jpg,test,8,bird of paradise,3
+3366,image_03366.jpg,test,8,bird of paradise,3
+3367,image_03367.jpg,test,8,bird of paradise,3
+3368,image_03368.jpg,test,8,bird of paradise,3
+4481,image_04481.jpg,test,71,gazania,8
+4482,image_04482.jpg,test,71,gazania,8
+4483,image_04483.jpg,test,71,gazania,8
+4484,image_04484.jpg,test,71,gazania,8
+4485,image_04485.jpg,test,71,gazania,8
+4486,image_04486.jpg,test,71,gazania,8
+4487,image_04487.jpg,validation,71,gazania,8
+4488,image_04488.jpg,train,71,gazania,8
+4489,image_04489.jpg,validation,71,gazania,8
+4490,image_04490.jpg,validation,71,gazania,8
+4491,image_04491.jpg,train,71,gazania,8
+4492,image_04492.jpg,test,71,gazania,8
+4493,image_04493.jpg,test,71,gazania,8
+4494,image_04494.jpg,test,71,gazania,8
+4495,image_04495.jpg,test,71,gazania,8
+4496,image_04496.jpg,test,71,gazania,8
+4497,image_04497.jpg,test,71,gazania,8
+4498,image_04498.jpg,validation,71,gazania,8
+4499,image_04499.jpg,test,71,gazania,8
+4500,image_04500.jpg,train,71,gazania,8
+4501,image_04501.jpg,test,71,gazania,8
+4502,image_04502.jpg,test,71,gazania,8
+4503,image_04503.jpg,test,71,gazania,8
+4504,image_04504.jpg,test,71,gazania,8
+4505,image_04505.jpg,test,71,gazania,8
+4506,image_04506.jpg,test,71,gazania,8
+4507,image_04507.jpg,train,71,gazania,8
+4508,image_04508.jpg,test,71,gazania,8
+4509,image_04509.jpg,test,71,gazania,8
+4510,image_04510.jpg,test,71,gazania,8
+4511,image_04511.jpg,test,71,gazania,8
+4512,image_04512.jpg,validation,71,gazania,8
+4513,image_04513.jpg,test,71,gazania,8
+4514,image_04514.jpg,test,71,gazania,8
+4515,image_04515.jpg,validation,71,gazania,8
+4516,image_04516.jpg,validation,71,gazania,8
+4517,image_04517.jpg,test,71,gazania,8
+4518,image_04518.jpg,train,71,gazania,8
+4519,image_04519.jpg,test,71,gazania,8
+4520,image_04520.jpg,test,71,gazania,8
+4521,image_04521.jpg,test,71,gazania,8
+4522,image_04522.jpg,test,71,gazania,8
+4523,image_04523.jpg,train,71,gazania,8
+4524,image_04524.jpg,train,71,gazania,8
+4525,image_04525.jpg,test,71,gazania,8
+4526,image_04526.jpg,test,71,gazania,8
+4527,image_04527.jpg,test,71,gazania,8
+4528,image_04528.jpg,test,71,gazania,8
+4529,image_04529.jpg,validation,71,gazania,8
+4530,image_04530.jpg,test,71,gazania,8
+4531,image_04531.jpg,test,71,gazania,8
+4532,image_04532.jpg,test,71,gazania,8
+4533,image_04533.jpg,test,71,gazania,8
+4534,image_04534.jpg,validation,71,gazania,8
+4535,image_04535.jpg,test,71,gazania,8
+4536,image_04536.jpg,test,71,gazania,8
+4537,image_04537.jpg,train,71,gazania,8
+4538,image_04538.jpg,train,71,gazania,8
+4539,image_04539.jpg,test,71,gazania,8
+4540,image_04540.jpg,validation,71,gazania,8
+4541,image_04541.jpg,test,71,gazania,8
+4542,image_04542.jpg,test,71,gazania,8
+4543,image_04543.jpg,test,71,gazania,8
+4544,image_04544.jpg,test,71,gazania,8
+4545,image_04545.jpg,test,71,gazania,8
+4546,image_04546.jpg,test,71,gazania,8
+4547,image_04547.jpg,test,71,gazania,8
+4548,image_04548.jpg,test,71,gazania,8
+4549,image_04549.jpg,test,71,gazania,8
+4550,image_04550.jpg,test,71,gazania,8
+4551,image_04551.jpg,test,71,gazania,8
+4552,image_04552.jpg,test,71,gazania,8
+4553,image_04553.jpg,test,71,gazania,8
+4554,image_04554.jpg,train,71,gazania,8
+4555,image_04555.jpg,test,71,gazania,8
+4556,image_04556.jpg,test,71,gazania,8
+4557,image_04557.jpg,test,71,gazania,8
+4953,image_04953.jpg,test,47,marigold,5
+4954,image_04954.jpg,test,47,marigold,5
+4955,image_04955.jpg,test,47,marigold,5
+4956,image_04956.jpg,test,47,marigold,5
+4957,image_04957.jpg,test,47,marigold,5
+4958,image_04958.jpg,test,47,marigold,5
+4959,image_04959.jpg,test,47,marigold,5
+4960,image_04960.jpg,test,47,marigold,5
+4961,image_04961.jpg,validation,47,marigold,5
+4962,image_04962.jpg,test,47,marigold,5
+4963,image_04963.jpg,test,47,marigold,5
+4964,image_04964.jpg,validation,47,marigold,5
+4965,image_04965.jpg,validation,47,marigold,5
+4966,image_04966.jpg,test,47,marigold,5
+4967,image_04967.jpg,test,47,marigold,5
+4968,image_04968.jpg,train,47,marigold,5
+4969,image_04969.jpg,validation,47,marigold,5
+4970,image_04970.jpg,train,47,marigold,5
+4971,image_04971.jpg,test,47,marigold,5
+4972,image_04972.jpg,test,47,marigold,5
+4973,image_04973.jpg,test,47,marigold,5
+4974,image_04974.jpg,test,47,marigold,5
+4975,image_04975.jpg,train,47,marigold,5
+4976,image_04976.jpg,test,47,marigold,5
+4977,image_04977.jpg,test,47,marigold,5
+4978,image_04978.jpg,train,47,marigold,5
+4979,image_04979.jpg,test,47,marigold,5
+4980,image_04980.jpg,test,47,marigold,5
+4981,image_04981.jpg,test,47,marigold,5
+4982,image_04982.jpg,test,47,marigold,5
+4983,image_04983.jpg,test,47,marigold,5
+4984,image_04984.jpg,test,47,marigold,5
+4985,image_04985.jpg,validation,47,marigold,5
+4986,image_04986.jpg,train,47,marigold,5
+4987,image_04987.jpg,test,47,marigold,5
+4988,image_04988.jpg,validation,47,marigold,5
+4989,image_04989.jpg,test,47,marigold,5
+4990,image_04990.jpg,test,47,marigold,5
+4991,image_04991.jpg,validation,47,marigold,5
+4992,image_04992.jpg,test,47,marigold,5
+4993,image_04993.jpg,train,47,marigold,5
+4994,image_04994.jpg,test,47,marigold,5
+4995,image_04995.jpg,test,47,marigold,5
+4996,image_04996.jpg,test,47,marigold,5
+4997,image_04997.jpg,test,47,marigold,5
+4998,image_04998.jpg,test,47,marigold,5
+4999,image_04999.jpg,test,47,marigold,5
+5000,image_05000.jpg,train,47,marigold,5
+5001,image_05001.jpg,test,47,marigold,5
+5002,image_05002.jpg,validation,47,marigold,5
+5003,image_05003.jpg,test,47,marigold,5
+5004,image_05004.jpg,train,47,marigold,5
+5005,image_05005.jpg,test,47,marigold,5
+5006,image_05006.jpg,test,47,marigold,5
+5007,image_05007.jpg,test,47,marigold,5
+5008,image_05008.jpg,test,47,marigold,5
+5009,image_05009.jpg,validation,47,marigold,5
+5010,image_05010.jpg,train,47,marigold,5
+5011,image_05011.jpg,test,47,marigold,5
+5012,image_05012.jpg,test,47,marigold,5
+5013,image_05013.jpg,test,47,marigold,5
+5014,image_05014.jpg,test,47,marigold,5
+5015,image_05015.jpg,train,47,marigold,5
+5016,image_05016.jpg,test,47,marigold,5
+5017,image_05017.jpg,test,47,marigold,5
+5018,image_05018.jpg,test,47,marigold,5
+5019,image_05019.jpg,validation,47,marigold,5
+5147,image_05147.jpg,test,5,english marigold,0
+5148,image_05148.jpg,test,5,english marigold,0
+5149,image_05149.jpg,test,5,english marigold,0
+5150,image_05150.jpg,test,5,english marigold,0
+5151,image_05151.jpg,test,5,english marigold,0
+5152,image_05152.jpg,test,5,english marigold,0
+5153,image_05153.jpg,test,5,english marigold,0
+5154,image_05154.jpg,test,5,english marigold,0
+5155,image_05155.jpg,test,5,english marigold,0
+5156,image_05156.jpg,test,5,english marigold,0
+5157,image_05157.jpg,test,5,english marigold,0
+5158,image_05158.jpg,test,5,english marigold,0
+5159,image_05159.jpg,test,5,english marigold,0
+5160,image_05160.jpg,test,5,english marigold,0
+5161,image_05161.jpg,train,5,english marigold,0
+5162,image_05162.jpg,validation,5,english marigold,0
+5163,image_05163.jpg,test,5,english marigold,0
+5164,image_05164.jpg,train,5,english marigold,0
+5165,image_05165.jpg,test,5,english marigold,0
+5166,image_05166.jpg,validation,5,english marigold,0
+5167,image_05167.jpg,train,5,english marigold,0
+5168,image_05168.jpg,validation,5,english marigold,0
+5169,image_05169.jpg,validation,5,english marigold,0
+5170,image_05170.jpg,test,5,english marigold,0
+5171,image_05171.jpg,test,5,english marigold,0
+5172,image_05172.jpg,test,5,english marigold,0
+5173,image_05173.jpg,test,5,english marigold,0
+5174,image_05174.jpg,train,5,english marigold,0
+5175,image_05175.jpg,test,5,english marigold,0
+5176,image_05176.jpg,test,5,english marigold,0
+5177,image_05177.jpg,test,5,english marigold,0
+5178,image_05178.jpg,validation,5,english marigold,0
+5179,image_05179.jpg,validation,5,english marigold,0
+5180,image_05180.jpg,test,5,english marigold,0
+5181,image_05181.jpg,test,5,english marigold,0
+5182,image_05182.jpg,train,5,english marigold,0
+5183,image_05183.jpg,test,5,english marigold,0
+5184,image_05184.jpg,test,5,english marigold,0
+5185,image_05185.jpg,validation,5,english marigold,0
+5186,image_05186.jpg,train,5,english marigold,0
+5187,image_05187.jpg,train,5,english marigold,0
+5188,image_05188.jpg,test,5,english marigold,0
+5189,image_05189.jpg,test,5,english marigold,0
+5190,image_05190.jpg,test,5,english marigold,0
+5191,image_05191.jpg,train,5,english marigold,0
+5192,image_05192.jpg,validation,5,english marigold,0
+5193,image_05193.jpg,test,5,english marigold,0
+5194,image_05194.jpg,train,5,english marigold,0
+5195,image_05195.jpg,test,5,english marigold,0
+5196,image_05196.jpg,test,5,english marigold,0
+5197,image_05197.jpg,test,5,english marigold,0
+5198,image_05198.jpg,test,5,english marigold,0
+5199,image_05199.jpg,train,5,english marigold,0
+5200,image_05200.jpg,test,5,english marigold,0
+5201,image_05201.jpg,test,5,english marigold,0
+5202,image_05202.jpg,test,5,english marigold,0
+5203,image_05203.jpg,test,5,english marigold,0
+5204,image_05204.jpg,validation,5,english marigold,0
+5205,image_05205.jpg,test,5,english marigold,0
+5206,image_05206.jpg,test,5,english marigold,0
+5207,image_05207.jpg,test,5,english marigold,0
+5208,image_05208.jpg,test,5,english marigold,0
+5209,image_05209.jpg,test,5,english marigold,0
+5210,image_05210.jpg,test,5,english marigold,0
+5211,image_05211.jpg,validation,5,english marigold,0
+5399,image_05399.jpg,test,54,sunflower,7
+5400,image_05400.jpg,train,54,sunflower,7
+5401,image_05401.jpg,test,54,sunflower,7
+5402,image_05402.jpg,test,54,sunflower,7
+5403,image_05403.jpg,test,54,sunflower,7
+5404,image_05404.jpg,validation,54,sunflower,7
+5405,image_05405.jpg,test,54,sunflower,7
+5406,image_05406.jpg,test,54,sunflower,7
+5407,image_05407.jpg,train,54,sunflower,7
+5408,image_05408.jpg,test,54,sunflower,7
+5409,image_05409.jpg,test,54,sunflower,7
+5410,image_05410.jpg,validation,54,sunflower,7
+5411,image_05411.jpg,test,54,sunflower,7
+5412,image_05412.jpg,train,54,sunflower,7
+5413,image_05413.jpg,validation,54,sunflower,7
+5414,image_05414.jpg,test,54,sunflower,7
+5415,image_05415.jpg,test,54,sunflower,7
+5416,image_05416.jpg,test,54,sunflower,7
+5417,image_05417.jpg,test,54,sunflower,7
+5418,image_05418.jpg,test,54,sunflower,7
+5419,image_05419.jpg,train,54,sunflower,7
+5420,image_05420.jpg,test,54,sunflower,7
+5421,image_05421.jpg,test,54,sunflower,7
+5422,image_05422.jpg,test,54,sunflower,7
+5423,image_05423.jpg,test,54,sunflower,7
+5424,image_05424.jpg,validation,54,sunflower,7
+5425,image_05425.jpg,train,54,sunflower,7
+5426,image_05426.jpg,test,54,sunflower,7
+5427,image_05427.jpg,test,54,sunflower,7
+5428,image_05428.jpg,train,54,sunflower,7
+5429,image_05429.jpg,test,54,sunflower,7
+5430,image_05430.jpg,train,54,sunflower,7
+5431,image_05431.jpg,train,54,sunflower,7
+5432,image_05432.jpg,test,54,sunflower,7
+5433,image_05433.jpg,test,54,sunflower,7
+5434,image_05434.jpg,test,54,sunflower,7
+5435,image_05435.jpg,test,54,sunflower,7
+5436,image_05436.jpg,test,54,sunflower,7
+5437,image_05437.jpg,train,54,sunflower,7
+5438,image_05438.jpg,test,54,sunflower,7
+5439,image_05439.jpg,test,54,sunflower,7
+5440,image_05440.jpg,test,54,sunflower,7
+5441,image_05441.jpg,validation,54,sunflower,7
+5442,image_05442.jpg,test,54,sunflower,7
+5443,image_05443.jpg,train,54,sunflower,7
+5444,image_05444.jpg,validation,54,sunflower,7
+5445,image_05445.jpg,test,54,sunflower,7
+5446,image_05446.jpg,validation,54,sunflower,7
+5447,image_05447.jpg,validation,54,sunflower,7
+5448,image_05448.jpg,test,54,sunflower,7
+5449,image_05449.jpg,validation,54,sunflower,7
+5450,image_05450.jpg,test,54,sunflower,7
+5451,image_05451.jpg,test,54,sunflower,7
+5452,image_05452.jpg,test,54,sunflower,7
+5453,image_05453.jpg,test,54,sunflower,7
+5454,image_05454.jpg,test,54,sunflower,7
+5455,image_05455.jpg,test,54,sunflower,7
+5456,image_05456.jpg,validation,54,sunflower,7
+5457,image_05457.jpg,test,54,sunflower,7
+5458,image_05458.jpg,test,54,sunflower,7
+5459,image_05459.jpg,test,54,sunflower,7
+6297,image_06297.jpg,test,50,common dandelion,6
+6298,image_06298.jpg,test,50,common dandelion,6
+6299,image_06299.jpg,test,50,common dandelion,6
+6300,image_06300.jpg,validation,50,common dandelion,6
+6301,image_06301.jpg,test,50,common dandelion,6
+6302,image_06302.jpg,test,50,common dandelion,6
+6303,image_06303.jpg,test,50,common dandelion,6
+6304,image_06304.jpg,test,50,common dandelion,6
+6305,image_06305.jpg,test,50,common dandelion,6
+6306,image_06306.jpg,test,50,common dandelion,6
+6307,image_06307.jpg,validation,50,common dandelion,6
+6308,image_06308.jpg,train,50,common dandelion,6
+6309,image_06309.jpg,test,50,common dandelion,6
+6310,image_06310.jpg,train,50,common dandelion,6
+6311,image_06311.jpg,test,50,common dandelion,6
+6312,image_06312.jpg,test,50,common dandelion,6
+6313,image_06313.jpg,validation,50,common dandelion,6
+6314,image_06314.jpg,test,50,common dandelion,6
+6315,image_06315.jpg,test,50,common dandelion,6
+6316,image_06316.jpg,test,50,common dandelion,6
+6317,image_06317.jpg,test,50,common dandelion,6
+6318,image_06318.jpg,test,50,common dandelion,6
+6319,image_06319.jpg,test,50,common dandelion,6
+6320,image_06320.jpg,test,50,common dandelion,6
+6321,image_06321.jpg,test,50,common dandelion,6
+6322,image_06322.jpg,test,50,common dandelion,6
+6323,image_06323.jpg,test,50,common dandelion,6
+6324,image_06324.jpg,test,50,common dandelion,6
+6325,image_06325.jpg,test,50,common dandelion,6
+6326,image_06326.jpg,test,50,common dandelion,6
+6327,image_06327.jpg,test,50,common dandelion,6
+6328,image_06328.jpg,test,50,common dandelion,6
+6329,image_06329.jpg,test,50,common dandelion,6
+6330,image_06330.jpg,test,50,common dandelion,6
+6331,image_06331.jpg,test,50,common dandelion,6
+6332,image_06332.jpg,test,50,common dandelion,6
+6333,image_06333.jpg,train,50,common dandelion,6
+6334,image_06334.jpg,test,50,common dandelion,6
+6335,image_06335.jpg,train,50,common dandelion,6
+6336,image_06336.jpg,test,50,common dandelion,6
+6337,image_06337.jpg,test,50,common dandelion,6
+6338,image_06338.jpg,test,50,common dandelion,6
+6339,image_06339.jpg,test,50,common dandelion,6
+6340,image_06340.jpg,test,50,common dandelion,6
+6341,image_06341.jpg,test,50,common dandelion,6
+6342,image_06342.jpg,test,50,common dandelion,6
+6343,image_06343.jpg,validation,50,common dandelion,6
+6344,image_06344.jpg,test,50,common dandelion,6
+6345,image_06345.jpg,test,50,common dandelion,6
+6528,image_06528.jpg,test,50,common dandelion,6
+6529,image_06529.jpg,test,50,common dandelion,6
+6530,image_06530.jpg,test,50,common dandelion,6
+6531,image_06531.jpg,train,50,common dandelion,6
+6532,image_06532.jpg,test,50,common dandelion,6
+6533,image_06533.jpg,test,50,common dandelion,6
+6534,image_06534.jpg,validation,50,common dandelion,6
+6535,image_06535.jpg,test,50,common dandelion,6
+6536,image_06536.jpg,test,50,common dandelion,6
+6537,image_06537.jpg,test,50,common dandelion,6
+6538,image_06538.jpg,test,50,common dandelion,6
+6539,image_06539.jpg,test,50,common dandelion,6
+6540,image_06540.jpg,test,50,common dandelion,6
+6541,image_06541.jpg,test,50,common dandelion,6
+6542,image_06542.jpg,test,50,common dandelion,6
+6543,image_06543.jpg,validation,50,common dandelion,6
+6544,image_06544.jpg,test,50,common dandelion,6
+6545,image_06545.jpg,test,50,common dandelion,6
+6546,image_06546.jpg,test,50,common dandelion,6
+6547,image_06547.jpg,train,50,common dandelion,6
+6548,image_06548.jpg,test,50,common dandelion,6
+6549,image_06549.jpg,train,50,common dandelion,6
+6550,image_06550.jpg,train,50,common dandelion,6
+6551,image_06551.jpg,test,50,common dandelion,6
+6552,image_06552.jpg,test,50,common dandelion,6
+6553,image_06553.jpg,validation,50,common dandelion,6
+6554,image_06554.jpg,test,50,common dandelion,6
+6555,image_06555.jpg,test,50,common dandelion,6
+6556,image_06556.jpg,train,50,common dandelion,6
+6557,image_06557.jpg,test,50,common dandelion,6
+6558,image_06558.jpg,test,50,common dandelion,6
+6559,image_06559.jpg,test,50,common dandelion,6
+6560,image_06560.jpg,validation,50,common dandelion,6
+6561,image_06561.jpg,test,50,common dandelion,6
+6562,image_06562.jpg,validation,50,common dandelion,6
+6563,image_06563.jpg,test,50,common dandelion,6
+6564,image_06564.jpg,validation,50,common dandelion,6
+6565,image_06565.jpg,test,50,common dandelion,6
+6566,image_06566.jpg,test,50,common dandelion,6
+6567,image_06567.jpg,train,50,common dandelion,6
+6568,image_06568.jpg,test,50,common dandelion,6
+6569,image_06569.jpg,test,50,common dandelion,6
+6570,image_06570.jpg,test,50,common dandelion,6
+7086,image_07086.jpg,test,10,globe thistle,4
+7087,image_07087.jpg,train,10,globe thistle,4
+7088,image_07088.jpg,test,10,globe thistle,4
+7089,image_07089.jpg,test,10,globe thistle,4
+7090,image_07090.jpg,test,10,globe thistle,4
+7091,image_07091.jpg,test,10,globe thistle,4
+7092,image_07092.jpg,test,10,globe thistle,4
+7093,image_07093.jpg,validation,10,globe thistle,4
+7094,image_07094.jpg,test,10,globe thistle,4
+7095,image_07095.jpg,validation,10,globe thistle,4
+7096,image_07096.jpg,train,10,globe thistle,4
+7097,image_07097.jpg,test,10,globe thistle,4
+7098,image_07098.jpg,train,10,globe thistle,4
+7099,image_07099.jpg,validation,10,globe thistle,4
+7100,image_07100.jpg,test,10,globe thistle,4
+7101,image_07101.jpg,test,10,globe thistle,4
+7102,image_07102.jpg,validation,10,globe thistle,4
+7103,image_07103.jpg,test,10,globe thistle,4
+7104,image_07104.jpg,validation,10,globe thistle,4
+7105,image_07105.jpg,test,10,globe thistle,4
+7106,image_07106.jpg,test,10,globe thistle,4
+7107,image_07107.jpg,train,10,globe thistle,4
+7108,image_07108.jpg,test,10,globe thistle,4
+7109,image_07109.jpg,test,10,globe thistle,4
+7110,image_07110.jpg,test,10,globe thistle,4
+7111,image_07111.jpg,test,10,globe thistle,4
+7112,image_07112.jpg,validation,10,globe thistle,4
+7113,image_07113.jpg,train,10,globe thistle,4
+7114,image_07114.jpg,validation,10,globe thistle,4
+7115,image_07115.jpg,test,10,globe thistle,4
+7116,image_07116.jpg,test,10,globe thistle,4
+7117,image_07117.jpg,train,10,globe thistle,4
+7118,image_07118.jpg,test,10,globe thistle,4
+7119,image_07119.jpg,test,10,globe thistle,4
+7120,image_07120.jpg,test,10,globe thistle,4
+7121,image_07121.jpg,test,10,globe thistle,4
+7122,image_07122.jpg,test,10,globe thistle,4
+7162,image_07162.jpg,test,6,tiger lily,1
+7163,image_07163.jpg,test,6,tiger lily,1
+7164,image_07164.jpg,test,6,tiger lily,1
+7165,image_07165.jpg,train,6,tiger lily,1
+7166,image_07166.jpg,validation,6,tiger lily,1
+7167,image_07167.jpg,validation,6,tiger lily,1
+7168,image_07168.jpg,test,6,tiger lily,1
+7169,image_07169.jpg,train,6,tiger lily,1
+7170,image_07170.jpg,test,6,tiger lily,1
+7171,image_07171.jpg,validation,6,tiger lily,1
+7172,image_07172.jpg,test,6,tiger lily,1
+7173,image_07173.jpg,validation,6,tiger lily,1
+7174,image_07174.jpg,test,6,tiger lily,1
+7175,image_07175.jpg,test,6,tiger lily,1
+7176,image_07176.jpg,test,6,tiger lily,1
+7177,image_07177.jpg,test,6,tiger lily,1
+7178,image_07178.jpg,train,6,tiger lily,1
+7179,image_07179.jpg,test,6,tiger lily,1
+7180,image_07180.jpg,validation,6,tiger lily,1
+7181,image_07181.jpg,validation,6,tiger lily,1
+7182,image_07182.jpg,test,6,tiger lily,1
+7183,image_07183.jpg,test,6,tiger lily,1
+7184,image_07184.jpg,validation,6,tiger lily,1
+7185,image_07185.jpg,test,6,tiger lily,1
+7186,image_07186.jpg,test,6,tiger lily,1
+7187,image_07187.jpg,test,6,tiger lily,1
+7188,image_07188.jpg,test,6,tiger lily,1
+7189,image_07189.jpg,test,6,tiger lily,1
+7190,image_07190.jpg,test,6,tiger lily,1
+7191,image_07191.jpg,train,6,tiger lily,1
+7192,image_07192.jpg,train,6,tiger lily,1
+7193,image_07193.jpg,test,6,tiger lily,1
+7194,image_07194.jpg,train,6,tiger lily,1
+7195,image_07195.jpg,train,6,tiger lily,1
+7196,image_07196.jpg,validation,6,tiger lily,1
+7197,image_07197.jpg,test,6,tiger lily,1
+7198,image_07198.jpg,test,6,tiger lily,1
+7199,image_07199.jpg,test,6,tiger lily,1
+7200,image_07200.jpg,test,7,moon orchid,2
+7201,image_07201.jpg,test,7,moon orchid,2
+7202,image_07202.jpg,test,7,moon orchid,2
+7203,image_07203.jpg,train,7,moon orchid,2
+7204,image_07204.jpg,test,7,moon orchid,2
+7205,image_07205.jpg,test,7,moon orchid,2
+7206,image_07206.jpg,test,7,moon orchid,2
+7207,image_07207.jpg,test,7,moon orchid,2
+7208,image_07208.jpg,test,7,moon orchid,2
+7209,image_07209.jpg,test,7,moon orchid,2
+7210,image_07210.jpg,validation,7,moon orchid,2
+7211,image_07211.jpg,test,7,moon orchid,2
+7212,image_07212.jpg,validation,7,moon orchid,2
+7213,image_07213.jpg,validation,7,moon orchid,2
+7214,image_07214.jpg,train,7,moon orchid,2
+7215,image_07215.jpg,train,7,moon orchid,2
+7216,image_07216.jpg,test,7,moon orchid,2
+7217,image_07217.jpg,test,7,moon orchid,2
+7218,image_07218.jpg,train,7,moon orchid,2
+7219,image_07219.jpg,validation,7,moon orchid,2
+7220,image_07220.jpg,test,7,moon orchid,2
+7221,image_07221.jpg,train,7,moon orchid,2
+7222,image_07222.jpg,test,7,moon orchid,2
+7223,image_07223.jpg,test,7,moon orchid,2
+7224,image_07224.jpg,validation,7,moon orchid,2
+7225,image_07225.jpg,train,7,moon orchid,2
+7226,image_07226.jpg,train,7,moon orchid,2
+7227,image_07227.jpg,test,7,moon orchid,2
+7228,image_07228.jpg,validation,7,moon orchid,2
+7229,image_07229.jpg,train,7,moon orchid,2
+7230,image_07230.jpg,validation,7,moon orchid,2
+7231,image_07231.jpg,validation,7,moon orchid,2
+7232,image_07232.jpg,test,7,moon orchid,2
+7233,image_07233.jpg,train,7,moon orchid,2
+8089,image_08089.jpg,test,71,gazania,8
+8090,image_08090.jpg,validation,10,globe thistle,4
+8091,image_08091.jpg,test,10,globe thistle,4
+8092,image_08092.jpg,train,10,globe thistle,4
+8093,image_08093.jpg,validation,10,globe thistle,4
+8094,image_08094.jpg,train,10,globe thistle,4
+8095,image_08095.jpg,train,10,globe thistle,4
+8096,image_08096.jpg,train,10,globe thistle,4
+8097,image_08097.jpg,validation,10,globe thistle,4
+8099,image_08099.jpg,test,7,moon orchid,2
+8100,image_08100.jpg,test,7,moon orchid,2
+8101,image_08101.jpg,validation,7,moon orchid,2
+8102,image_08102.jpg,test,7,moon orchid,2
+8103,image_08103.jpg,train,7,moon orchid,2
+8104,image_08104.jpg,validation,7,moon orchid,2
+8105,image_08105.jpg,train,6,tiger lily,1
+8106,image_08106.jpg,validation,6,tiger lily,1
+8107,image_08107.jpg,test,6,tiger lily,1
+8108,image_08108.jpg,train,6,tiger lily,1
+8109,image_08109.jpg,train,6,tiger lily,1
+8110,image_08110.jpg,test,6,tiger lily,1
+8111,image_08111.jpg,validation,6,tiger lily,1

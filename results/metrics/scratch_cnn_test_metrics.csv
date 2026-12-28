@@ -1,0 +1,2 @@
+model,learning_rate,dropout,selected_epoch,accuracy,macro_precision,macro_recall,macro_f1,test_images
+Four-block CNN trained from scratch,0.001,0.2,11,0.4831730769230769,0.5419344764425594,0.6031080851014766,0.5100759380194725,832
